@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Advanced Task Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+
+            <h1>
+                <i class="fa-solid fa-list-check"></i>
+                Advanced Task Manager
+            </h1>
+
+            <p>
+                Organize your productivity beautifully
+            </p>
+
+        </div>
+
+        <div class="form-section">
+
+            <div class="input-group">
+
+                <label>Task Title</label>
+
+                <input
+                    type="text"
+                    id="title"
+                    placeholder="Enter Task Title">
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Task Description</label>
+
+                <textarea
+                    id="description"
+                    placeholder="Enter Task Description">
+                </textarea>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Reminder Date & Time</label>
+
+                <input
+                    type="datetime-local"
+                    id="reminderTime">
+
+            </div>
+
+            <button onclick="addTask()">
+                <i class="fa-solid fa-plus"></i>
+                Add Task
+            </button>
+
+        </div>
+
+        <div class="stats-container">
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-list"></i>
+
+                <h2 id="totalTasks">0</h2>
+
+                <p>Total Tasks</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+                <h2 id="completedTasks">0</h2>
+
+                <p>Completed Tasks</p>
+
+            </div>
+
+        </div>
+
+        <div class="task-header">
+
+            <h2>Your Tasks</h2>
+
+        </div>
+
+        <div id="taskList"></div>
+
+    </div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
